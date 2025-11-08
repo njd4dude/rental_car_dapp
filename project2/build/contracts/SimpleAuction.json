@@ -6113,10 +6113,16 @@
       "links": {},
       "address": "0x869cc577A330ee22A4E04f93Dd71D185997E769C",
       "transactionHash": "0xd7bb3b5b828e691f548364abfe71e2c7157c27b3fcc082cf809bfef6555ddf2a"
+    },
+    "1762577431673": {
+      "events": {},
+      "links": {},
+      "address": "0xa0e581d7fE5B589b76407Fb07BDcB065A369096b",
+      "transactionHash": "0x1cac261acd36a311288efab7e1297914ce00b3d2d0c2d0382f12e227c42a0c4e"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2025-11-08T02:39:00.781Z",
+  "updatedAt": "2025-11-08T05:07:26.700Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
