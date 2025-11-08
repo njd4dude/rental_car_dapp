@@ -5,7 +5,7 @@ const Web3 = require("web3").default;
 const web3 = new Web3("http://127.0.0.1:8545");
 
 // Replace with your deployed contract's address
-const contractAddress = "0xb503b3c88f07193814c3c0a1d47743cbc2877ec3";
+const contractAddress = "0xb84ce0c6246a22c686b15b435e20cb0646899917";
 
 // Replace with your deployed contract's ABI
 const contractABI = require("./build/contracts/Storage.json").abi;
@@ -14,7 +14,7 @@ const contractABI = require("./build/contracts/Storage.json").abi;
 const storageContract = new web3.eth.Contract(contractABI, contractAddress);
 
 // Example account (replace with a valid account from Ganache or your provider)
-const account = "0xE3B954A0458f81fAe1F790C3c704a46720049738";
+const account = "0x0762910eC9C2822FD5bd71a93f616B1D91a823e2";
 
 // Function to store a number in the contract
 async function storeNumber(number) {

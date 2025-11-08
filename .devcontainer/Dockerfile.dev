@@ -4,9 +4,10 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 # Base packages, Git, and Node.js 18 LTS
 RUN apt-get update && apt-get install -y curl sudo git \
-  && curl -fsSL https://deb.nodesource.com/setup_18.x | bash - \
+  && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
   && apt-get install -y nodejs \
-  && npm install -g truffle ganache-cli \
+  && npm install -g npm@11.6.2 \
+  && npm install -g truffle ganache \
   && rm -rf /var/lib/apt/lists/*
 
 # Non-root user
